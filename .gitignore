@@ -1,0 +1,19 @@
+# Raw Data and Output Files
+*.tif
+*.tiff
+*.csv
+*.png
+*.txt
+*.vtp
+*.vtk
+
+# Python Cache & Environments
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# System & IDE Identifier Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
